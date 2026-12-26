@@ -14,7 +14,7 @@ The Arduino Uno firmware receives motor control commands from Unity through seri
 
 The four motors provide directional haptic feedback relative to the user's forward direction:
 <p align="center">
-  <img src="Media/Signaling_Model.png" width="350">
+  <img src=".github/images/Signaling_Model.png" width="350">
 </p>
 
 ### Serial Communication
@@ -27,15 +27,15 @@ Example command:
 ## Unity VR Simulation
 | Instructions | Tutorial |
 | --- | --- |
-| ![](Media/VR_Instructions.png) | ![](Media/VR_Tutorial.png) |
+| ![](.github/images/VR_Instructions.png) | ![](.github/images/VR_Tutorial.png) |
 | Obstacle Course | Macular Degeneration |
-| ![](Media/VR_Environment.png) | ![](Media/Macular_Degeneration.png) |
+| ![](.github/images/VR_Environment.png) | ![](.github/images/Macular_Degeneration.png) |
 
 A C#-based Unity environment simulates obstacle avoidance under complete blindness and macular degeneration conditions. The simulation handles obstacle generation, state encoding, collision detection, haptic signaling, and performance tracking. Unity sends motor commands to the Arduino through serial communication at 20 Hz.
 
 ## Reinforcement Learning
 <p align="center">
-  <img src="Media/SARSA_Visualization.png" width="300">
+  <img src=".github/images/SARSA_Visualization.png" width="300">
 </p>
 A SARSA reinforcement learning algorithm was implemented in Python to identify vibration patterns that encourage safer navigation.
 

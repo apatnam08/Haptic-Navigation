@@ -1,4 +1,7 @@
 # Adaptive Haptic Navigation Prototype
+<p align="center">
+  <img src="Media/Prototype.png" width="450">
+</p>
 A wearable haptic feedback system for investigating how adaptive signaling can help with obstacle avoidance for blind and low-vision (BLV) navigation. The project integrates custom electronics, Arduino firmware, a Unity virtual reality environment, and reinforcement learning.
 
 ## Hardware

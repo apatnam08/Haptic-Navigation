@@ -1,2 +1,25 @@
-# Haptic-Navigation
-Adaptive wearable haptic navigation system using reinforcement learning for obstacle avoidance in low-vision environments.
+# Adaptive Haptic Navigation Prototype
+A wearable haptic feedback system for investigating how adaptive signaling can help with obstacle avoidance for blind and low-vision (BLV) navigation. The project integrates custom electronics, Arduino firmware, a Unity virtual reality environment, and reinforcement learning.
+
+## Hardware
+The wearable prototype uses four eccentric rotating mass (ERM) vibration motors positioned around the torso to communicate directional information. A custom PCB uses MOSFET-based motor drivers and flyback protection. A CAD-designed motor mount supports the wearable assembly.
+
+## Firmware
+The Arduino Uno firmware receives motor control commands from Unity through serial communication at 9600 baud. PWM is used to control the vibration intensity of the four ERM motors.
+
+### Signaling Directions
+The four motors provide directional haptic feedback relative to the user's forward direction:
+
+| Motor | Angle | Direction |
+|-------|-------|-----------|
+| 1 | -90° | Left |
+| 2 | -30° | Front-left |
+| 3 | +30° | Front-right |
+| 4 | +90° | Right |
+
+### Serial Communication
+Unity sends the direction and corresponding vibration intensity of each motor to the Arduino.
+Example command:
+```text
+-90:0;-30:100;30:0;90:0;
+```

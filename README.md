@@ -58,3 +58,18 @@ The agent was trained over 10,000 episodes using SARSA and tested across 500 ran
 4. The Arduino firmware adjusts each motor's vibration intensity using PWM.
 
 This process repeats in real time as obstacle positions and user movement change.
+
+## Technologies
+C/C++ · C# · Python · Arduino · Unity · Autodesk EAGLE · Fusion 360 · Serial Communication · Reinforcement Learning (SARSA)
+
+## Research and Development
+This project was completed as an independent research project under the mentorship of Dr. Alain Boldini at the New York Institute of Technology (NYIT).
+
+I was responsible for the end-to-end development of the system, including:
+- Custom PCB design and motor driver circuitry
+- Haptic belt assembly and CAD modeling
+- Arduino firmware and serial communication
+- Unity VR environment and obstacle avoidance mechanics
+- SARSA reinforcement learning and policy generation
+- Hardware-software integration
+- Experimental testing and data analysis

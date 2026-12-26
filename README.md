@@ -21,7 +21,7 @@ The four motors provide directional haptic feedback relative to the user's forwa
 Unity sends the direction and corresponding vibration intensity of each motor to the Arduino.
 Example command:
 ```text
--90:0;-30:100;30:0;90:0;
+-90:100;-30:0;30:0;90:0;
 ```
 
 ## Unity VR Simulation

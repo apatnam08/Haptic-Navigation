@@ -11,10 +11,11 @@ The wearable prototype uses four eccentric rotating mass (ERM) vibration motors 
 The Arduino Uno firmware receives motor control commands from Unity through serial communication at 9600 baud. PWM is used to control the vibration intensity of the four ERM motors.
 
 ### Signaling Directions
+
+The four motors provide directional haptic feedback relative to the user's forward direction:
 <p align="center">
   <img src="Media/Signaling_Model.png" width="350">
 </p>
-The four motors provide directional haptic feedback relative to the user's forward direction:
 
 ### Serial Communication
 Unity sends the direction and corresponding vibration intensity of each motor to the Arduino.

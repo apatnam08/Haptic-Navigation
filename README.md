@@ -24,13 +24,14 @@ Example command:
 ```
 
 ## Unity VR Simulation
-| Obstacle Course | Central Scotoma |
+| Obstacle Course | Macular Degeneration |
 | --- | --- |
-| ![](Media/VR_Environment.png) | ![](Media/Central_Scotoma.png) |
+| ![](Media/VR_Environment.png) | ![](Media/Macular_Degeneration.png) |
 
 | Instructions | Tutorial |
 | --- | --- |
 | ![](Media/VR_Instructions.png) | ![](Media/VR_Tutorial.png) |
+
 A C#-based Unity environment simulates obstacle avoidance under complete blindness and macular degeneration conditions. The simulation handles obstacle generation, state encoding, collision detection, haptic signaling, and performance tracking. Unity sends motor commands to the Arduino through serial communication at 20 Hz.
 
 ## Reinforcement Learning

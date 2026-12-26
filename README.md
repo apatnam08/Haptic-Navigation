@@ -11,14 +11,10 @@ The wearable prototype uses four eccentric rotating mass (ERM) vibration motors 
 The Arduino Uno firmware receives motor control commands from Unity through serial communication at 9600 baud. PWM is used to control the vibration intensity of the four ERM motors.
 
 ### Signaling Directions
+<p align="center">
+  <img src="Media/Signaling_Model.png" width="350">
+</p>
 The four motors provide directional haptic feedback relative to the user's forward direction:
-
-| Motor | Angle | Direction |
-|-------|-------|-----------|
-| 1 | -90° | Left |
-| 2 | -30° | Front-left |
-| 3 | +30° | Front-right |
-| 4 | +90° | Right |
 
 ### Serial Communication
 Unity sends the direction and corresponding vibration intensity of each motor to the Arduino.
@@ -28,9 +24,19 @@ Example command:
 ```
 
 ## Unity VR Simulation
+| Obstacle Course | Central Scotoma |
+| --- | --- |
+| ![](Media/VR_Environment.png) | ![](Media/Central_Scotoma.png) |
+
+| Instructions | Tutorial |
+| --- | --- |
+| ![](Media/VR_Instructions.png) | ![](Media/VR_Tutorial.png) |
 A C#-based Unity environment simulates obstacle avoidance under complete blindness and macular degeneration conditions. The simulation handles obstacle generation, state encoding, collision detection, haptic signaling, and performance tracking. Unity sends motor commands to the Arduino through serial communication at 20 Hz.
 
 ## Reinforcement Learning
+<p align="center">
+  <img src="Media/SARSA_Visualization.png" width="300">
+</p>
 A SARSA reinforcement learning algorithm was implemented in Python to identify vibration patterns that encourage safer navigation.
 
 ### Environment Setup

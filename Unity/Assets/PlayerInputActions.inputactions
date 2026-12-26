@@ -1,0 +1,34 @@
+{
+    "name": "PlayerInputActions",
+    "maps": [
+        {
+            "name": "Gameplay",
+            "id": "bb15e2e9-8aa7-4d4c-964c-59698924ada5",
+            "actions": [
+                {
+                    "name": "StartSimulation",
+                    "type": "Button",
+                    "id": "ab3bfccc-0ee7-4f48-95a9-79b6393a0e93",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "0e7d2967-c16e-48b0-aadb-c62a02dcca06",
+                    "path": "<XRController>{RightHand}/primaryButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "StartSimulation",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}

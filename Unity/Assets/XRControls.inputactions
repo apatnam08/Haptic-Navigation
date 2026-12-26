@@ -1,0 +1,34 @@
+{
+    "name": "XRControls",
+    "maps": [
+        {
+            "name": "Player",
+            "id": "cd316505-271b-4fce-8493-8ace307f11d9",
+            "actions": [
+                {
+                    "name": "RightStickDirection",
+                    "type": "Value",
+                    "id": "5f171bd4-14bd-43e9-bae0-e91b2fb42c7a",
+                    "expectedControlType": "Vector2",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "cf1f5744-a621-434b-88c1-b5174031cde2",
+                    "path": "<XRController>{RightHand}/thumbstick",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "RightStickDirection",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}

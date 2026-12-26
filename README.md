@@ -26,6 +26,7 @@ Example command:
 
 ## Unity VR Simulation
 | Instructions | Tutorial |
+| --- || --- |
 | ![](Media/VR_Instructions.png) | ![](Media/VR_Tutorial.png) |
 | Obstacle Course | Macular Degeneration |
 | ![](Media/VR_Environment.png) | ![](Media/Macular_Degeneration.png) |

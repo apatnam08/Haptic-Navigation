@@ -2,32 +2,41 @@
 A wearable haptic feedback system for investigating how adaptive signaling can help with obstacle avoidance for blind and low-vision (BLV) navigation. The project integrates custom electronics, Arduino firmware, a Unity virtual reality environment, and reinforcement learning.
 
 ## Hardware
-The wearable prototype uses four eccentric rotating mass (ERM) vibration motors positioned around the torso to communicate directional information. A custom PCB uses MOSFET-based motor drivers and flyback protection, while a CAD motor mount supports the wearable assembly.
+<p align="center">
+  <img src="Media/Prototype.png" width="450">
+</p>
+The wearable prototype uses four eccentric rotating mass (ERM) vibration motors positioned around the torso to communicate directional information. A custom PCB uses MOSFET-based motor drivers and flyback protection, while CAD motor mounts house each assembly. The system connects to a wearable waist trainer belt and is powered by a battery.
 
 ## Firmware
 The Arduino Uno firmware receives motor control commands from Unity through serial communication at 9600 baud. PWM is used to control the vibration intensity of the four ERM motors.
 
 ### Signaling Directions
-The four motors provide directional haptic feedback relative to the user's forward direction:
 
-| Motor | Angle | Direction |
-|-------|-------|-----------|
-| 1 | -90° | Left |
-| 2 | -30° | Front-left |
-| 3 | +30° | Front-right |
-| 4 | +90° | Right |
+The four motors provide directional haptic feedback relative to the user's forward direction:
+<p align="center">
+  <img src="Media/Signaling_Model.png" width="350">
+</p>
 
 ### Serial Communication
 Unity sends the direction and corresponding vibration intensity of each motor to the Arduino.
 Example command:
 ```text
--90:0;-30:100;30:0;90:0;
+-90:100;-30:0;30:0;90:0;
 ```
 
 ## Unity VR Simulation
+| Instructions | Tutorial |
+| --- | --- |
+| ![](Media/VR_Instructions.png) | ![](Media/VR_Tutorial.png) |
+| Obstacle Course | Macular Degeneration |
+| ![](Media/VR_Environment.png) | ![](Media/Macular_Degeneration.png) |
+
 A C#-based Unity environment simulates obstacle avoidance under complete blindness and macular degeneration conditions. The simulation handles obstacle generation, state encoding, collision detection, haptic signaling, and performance tracking. Unity sends motor commands to the Arduino through serial communication at 20 Hz.
 
 ## Reinforcement Learning
+<p align="center">
+  <img src="Media/SARSA_Visualization.png" width="300">
+</p>
 A SARSA reinforcement learning algorithm was implemented in Python to identify vibration patterns that encourage safer navigation.
 
 ### Environment Setup
@@ -49,3 +58,18 @@ The agent was trained over 10,000 episodes using SARSA and tested across 500 ran
 4. The Arduino firmware adjusts each motor's vibration intensity using PWM.
 
 This process repeats in real time as obstacle positions and user movement change.
+
+## Technologies
+C/C++ · C# · Python · Arduino · Unity · Autodesk EAGLE · Fusion 360 · Serial Communication · Reinforcement Learning (SARSA)
+
+## Research and Development
+This project was completed as an independent research project under the mentorship of Dr. Alain Boldini at the New York Institute of Technology (NYIT).
+
+I was responsible for the end-to-end development of the system, including:
+- Custom PCB design and motor driver circuitry
+- Haptic belt assembly and CAD modeling
+- Arduino firmware and serial communication
+- Unity VR environment and obstacle avoidance mechanics
+- SARSA reinforcement learning and policy generation
+- Hardware-software integration
+- Experimental testing and data analysis

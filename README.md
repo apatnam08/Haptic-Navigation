@@ -3,18 +3,18 @@ A wearable haptic feedback system for investigating how adaptive signaling can h
 
 ## Hardware
 <p align="center">
-  <img src="Media/Prototype.png" width="450">
+  <img src=".github/images/Prototype.png" width="450">
 </p>
 The wearable prototype uses four eccentric rotating mass (ERM) vibration motors positioned around the torso to communicate directional information. A custom PCB uses MOSFET-based motor drivers and flyback protection, while CAD motor mounts house each assembly. The system connects to a wearable waist trainer belt and is powered by a battery.
 
 ## Firmware
-The Arduino Uno firmware receives motor control commands from Unity through serial communication at 9600 baud. PWM is used to control the vibration intensity of the four ERM motors.
+The Arduino Mega 2560 firmware receives motor control commands from Unity through serial communication at 9600 baud. PWM is used to control the vibration intensity of the four ERM motors.
 
 ### Signaling Directions
 
 The four motors provide directional haptic feedback relative to the user's forward direction:
 <p align="center">
-  <img src="Media/Signaling_Model.png" width="350">
+  <img src=".github/images/Signaling_Model.png" width="350">
 </p>
 
 ### Serial Communication
@@ -25,17 +25,30 @@ Example command:
 ```
 
 ## Unity VR Simulation
-| Instructions | Tutorial |
-| --- | --- |
-| ![](Media/VR_Instructions.png) | ![](Media/VR_Tutorial.png) |
-| Obstacle Course | Macular Degeneration |
-| ![](Media/VR_Environment.png) | ![](Media/Macular_Degeneration.png) |
+<table align="center">
+  <tr>
+    <th>Instructions</th>
+    <th>Tutorial</th>
+  </tr>
+  <tr>
+    <td><img src=".github/images/VR_Instructions.png" width="350" height="210"></td>
+    <td><img src=".github/images/VR_Tutorial.png" width="350" height="210"></td>
+  </tr>
+  <tr>
+    <th>Obstacle Course</th>
+    <th>Macular Degeneration</th>
+  </tr>
+  <tr>
+    <td><img src=".github/images/VR_Environment.png" width="350" height="210"></td>
+    <td><img src=".github/images/Macular_Degeneration.png" width="350" height="210"></td>
+  </tr>
+</table>
 
 A C#-based Unity environment simulates obstacle avoidance under complete blindness and macular degeneration conditions. The simulation handles obstacle generation, state encoding, collision detection, haptic signaling, and performance tracking. Unity sends motor commands to the Arduino through serial communication at 20 Hz.
 
 ## Reinforcement Learning
 <p align="center">
-  <img src="Media/SARSA_Visualization.png" width="300">
+  <img src=".github/images/SARSA_Visualization.png" width="240">
 </p>
 A SARSA reinforcement learning algorithm was implemented in Python to identify vibration patterns that encourage safer navigation.
 
@@ -48,7 +61,7 @@ A SARSA reinforcement learning algorithm was implemented in Python to identify v
 - **Actions:** Four motors with four intensity levels, producing 256 possible vibration patterns.
 - **Rewards:** Positive rewards for progress and goal completion, with penalties for collisions and distance traveled.
 
-### Training and Integration
+### Training
 The agent was trained over 10,000 episodes using SARSA and tested across 500 randomized obstacle configurations. The learned policy is exported as a JSON vector.
 
 ### Unity and Hardware Integration

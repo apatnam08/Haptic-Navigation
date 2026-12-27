@@ -25,11 +25,24 @@ Example command:
 ```
 
 ## Unity VR Simulation
-| Instructions | Tutorial |
-| :---: | :---: |
-| <img src=".github/images/VR_Instructions.png" width="350"> | <img src=".github/images/VR_Tutorial.png" width="350"> |
-| **Obstacle Course** | **Macular Degeneration** |
-| <img src=".github/images/VR_Environment.png" width="350"> | <img src=".github/images/Macular_Degeneration.png" width="350"> |
+<table align="center">
+  <tr>
+    <th>Instructions</th>
+    <th>Tutorial</th>
+  </tr>
+  <tr>
+    <td><img src=".github/images/VR_Instructions.png" width="350"></td>
+    <td><img src=".github/images/VR_Tutorial.png" width="350"></td>
+  </tr>
+  <tr>
+    <th>Obstacle Course</th>
+    <th>Macular Degeneration</th>
+  </tr>
+  <tr>
+    <td><img src=".github/images/VR_Environment.png" width="350"></td>
+    <td><img src=".github/images/Macular_Degeneration.png" width="350"></td>
+  </tr>
+</table>
 
 A C#-based Unity environment simulates obstacle avoidance under complete blindness and macular degeneration conditions. The simulation handles obstacle generation, state encoding, collision detection, haptic signaling, and performance tracking. Unity sends motor commands to the Arduino through serial communication at 20 Hz.
 

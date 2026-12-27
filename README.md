@@ -4,7 +4,7 @@ A wearable haptic feedback system for investigating how adaptive signaling can h
 ## Hardware
 <p align="center">
   <img src=".github/images/Prototype.png" width="450">
-  <img src=".github/images/Assembled_PCB.png" width="230">
+  <img src=".github/images/Assembled_PCB.png" width="240">
 </p>
 The wearable prototype uses four eccentric rotating mass (ERM) vibration motors positioned around the torso to communicate directional information. A custom PCB uses MOSFET-based motor drivers and flyback protection, while CAD motor mounts house each assembly. The system connects to a wearable waist trainer belt and is powered by a battery.
 

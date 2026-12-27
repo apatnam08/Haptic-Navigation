@@ -8,7 +8,7 @@ A wearable haptic feedback system for investigating how adaptive signaling can h
 The wearable prototype uses four eccentric rotating mass (ERM) vibration motors positioned around the torso to communicate directional information. A custom PCB uses MOSFET-based motor drivers and flyback protection, while CAD motor mounts house each assembly. The system connects to a wearable waist trainer belt and is powered by a battery.
 
 ## Firmware
-The Arduino Uno firmware receives motor control commands from Unity through serial communication at 9600 baud. PWM is used to control the vibration intensity of the four ERM motors.
+The Arduino Mega 2560 firmware receives motor control commands from Unity through serial communication at 9600 baud. PWM is used to control the vibration intensity of the four ERM motors.
 
 ### Signaling Directions
 
@@ -26,16 +26,16 @@ Example command:
 
 ## Unity VR Simulation
 | Instructions | Tutorial |
-| --- | --- |
-| ![](.github/images/VR_Instructions.png) | ![](.github/images/VR_Tutorial.png) |
-| Obstacle Course | Macular Degeneration |
-| ![](.github/images/VR_Environment.png) | ![](.github/images/Macular_Degeneration.png) |
+| :---: | :---: |
+| <img src=".github/images/VR_Instructions.png" width="350"> | <img src=".github/images/VR_Tutorial.png" width="350"> |
+| **Obstacle Course** | **Macular Degeneration** |
+| <img src=".github/images/VR_Environment.png" width="350"> | <img src=".github/images/Macular_Degeneration.png" width="350"> |
 
 A C#-based Unity environment simulates obstacle avoidance under complete blindness and macular degeneration conditions. The simulation handles obstacle generation, state encoding, collision detection, haptic signaling, and performance tracking. Unity sends motor commands to the Arduino through serial communication at 20 Hz.
 
 ## Reinforcement Learning
 <p align="center">
-  <img src=".github/images/SARSA_Visualization.png" width="300">
+  <img src=".github/images/SARSA_Visualization.png" width="240">
 </p>
 A SARSA reinforcement learning algorithm was implemented in Python to identify vibration patterns that encourage safer navigation.
 
@@ -48,7 +48,7 @@ A SARSA reinforcement learning algorithm was implemented in Python to identify v
 - **Actions:** Four motors with four intensity levels, producing 256 possible vibration patterns.
 - **Rewards:** Positive rewards for progress and goal completion, with penalties for collisions and distance traveled.
 
-### Training and Integration
+### Training
 The agent was trained over 10,000 episodes using SARSA and tested across 500 randomized obstacle configurations. The learned policy is exported as a JSON vector.
 
 ### Unity and Hardware Integration

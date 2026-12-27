@@ -31,16 +31,16 @@ Example command:
     <th>Tutorial</th>
   </tr>
   <tr>
-    <td><img src=".github/images/VR_Instructions.png" width="350"></td>
-    <td><img src=".github/images/VR_Tutorial.png" width="350"></td>
+    <td><img src=".github/images/VR_Instructions.png" width="350" height="250"></td>
+    <td><img src=".github/images/VR_Tutorial.png" width="350" height="250"></td>
   </tr>
   <tr>
     <th>Obstacle Course</th>
     <th>Macular Degeneration</th>
   </tr>
   <tr>
-    <td><img src=".github/images/VR_Environment.png" width="350"></td>
-    <td><img src=".github/images/Macular_Degeneration.png" width="350"></td>
+    <td><img src=".github/images/VR_Environment.png" width="350" height="250"></td>
+    <td><img src=".github/images/Macular_Degeneration.png" width="350" height="250"></td>
   </tr>
 </table>
 

@@ -60,21 +60,22 @@ A SARSA reinforcement learning algorithm was implemented in Python to identify v
 ### States, Actions, and Rewards
 - **States:** Obstacle positions within a forward-facing semicircular sensing region with a radius of 0.8 m.
 - **Actions:** Four motors with four intensity levels, producing 256 possible vibration patterns.
-- **Rewards:** Positive rewards for progress and goal completion, with penalties for collisions and distance traveled.
+- **Rewards:** Positive rewards for progress and goal completion, with penalties for collisions and distance traveled. 
 
 ### Training
-The agent was trained over 10,000 episodes using SARSA and tested across 500 randomized obstacle configurations. The learned policy is exported as a JSON vector.
+The agent was trained over 10,000 episodes using SARSA to identify which vibration patterns maximized expected cumulative reward in each state. The learned policy is exported as a JSON vector.
 
 ### Unity and Hardware Integration
 1. Unity identifies nearby obstacles and matches their positions to a corresponding state.
 2. The policy vector determines the vibration pattern associated with that state.
 3. The vibration pattern is decoded into four individual motor intensities and sent to the Arduino via serial communication.
 4. The Arduino firmware adjusts each motor's vibration intensity using PWM.
+5. The user moves in the VR environment in response to the vibration felt.
 
 This process repeats in real time as obstacle positions and user movement change.
 
 ## Technology
-C/C++ · C# · Python · Arduino · Unity · Autodesk EAGLE · Fusion 360 · Serial Communication · Reinforcement Learning (SARSA)
+C++ · Python · C# · Arduino · Unity · Autodesk EAGLE · Fusion 360 · Serial Communication · Reinforcement Learning (SARSA)
 
 ## Research and Development
 This project was completed as an independent research project under the mentorship of Dr. Alain Boldini at the New York Institute of Technology (NYIT).

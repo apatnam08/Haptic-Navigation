@@ -51,7 +51,7 @@ A C#-based Unity environment simulates obstacle avoidance under complete blindne
 <p align="center">
   <img src=".github/images/SARSA_Visualization.png" width="240">
 </p>
-A SARSA reinforcement learning algorithm was implemented in Python to identify vibration patterns that encourage safer navigation.
+A SARSA (State–Action–Reward–State–Action) reinforcement learning algorithm was implemented in Python to identify vibration patterns that encourage safer navigation.
 
 ### Environment Setup
 - 2D grid environment with four randomly placed obstacles.

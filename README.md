@@ -78,7 +78,7 @@ This process repeats in real time as obstacle positions and user movement change
 C++ · Python · C# · Arduino · Unity · Autodesk EAGLE · Fusion 360 · Serial Communication · Reinforcement Learning (SARSA)
 
 ## Research and Development
-This project was completed as an independent research project under the mentorship of Dr. Alain Boldini at the New York Institute of Technology (NYIT).
+This was completed as an independent research project under the mentorship of Dr. Alain Boldini at the New York Institute of Technology (NYIT).
 
 I was responsible for end-to-end development, including:
 - Custom PCB design and motor driver circuitry

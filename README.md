@@ -1,4 +1,4 @@
-# Wearable Haptic Navigation Prototype \n & Reinforcement Learning
+# Wearable Haptic Navigation Prototype & Reinforcement Learning
 A wearable haptic feedback prototype and reinforcement learning approach for studying how adaptive signaling can help with obstacle avoidance for blind and low-vision (BLV) navigation. The system integrates custom electronics, Arduino firmware, a Unity VR simulation, and a SARSA-based signaling algorithm.
 
 ## Hardware

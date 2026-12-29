@@ -73,7 +73,7 @@ The agent was trained over 10,000 episodes using SARSA and tested across 500 ran
 
 This process repeats in real time as obstacle positions and user movement change.
 
-## Technologies
+## Technology
 C/C++ · C# · Python · Arduino · Unity · Autodesk EAGLE · Fusion 360 · Serial Communication · Reinforcement Learning (SARSA)
 
 ## Research and Development

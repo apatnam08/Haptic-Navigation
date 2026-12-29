@@ -1,4 +1,4 @@
-# Adaptive Haptic Navigation Prototype
+# Wearable Haptic Navigation Prototype & SARSA-Based Signaling
 A wearable haptic feedback system for investigating how adaptive signaling can help with obstacle avoidance for blind and low-vision (BLV) navigation. The project integrates custom electronics, Arduino firmware, a Unity virtual reality environment, and reinforcement learning.
 
 ## Hardware
